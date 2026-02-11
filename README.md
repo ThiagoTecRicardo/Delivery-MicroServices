@@ -9,7 +9,8 @@ Este projeto implementa uma arquitetura baseada em **microsserviços** para um s
 - **Eureka Server** – Service Discovery  
 - **API Gateway** – Roteamento e balanceamento de requisições  
 - **Feign Client** – Comunicação entre serviços  
-- **H2 / MySQL** – Banco de dados para persistência  
+- **PostgreSQL** – Banco de dados para persistência
+- **Kafka** – Service Discovery
 - **Docker** – Containerização dos serviços  
 - **Postman** – Testes de APIs  
 
